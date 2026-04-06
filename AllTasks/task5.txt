@@ -1,0 +1,17 @@
+Q1: You are leading a team of 4 QA engineers. The sprint velocity is dropping due to flaky automation tests. 
+How will you handle this situation?
+
+Answer : I would identify and prioritize flaky tests, fix critical ones, and 
+quarantine low-priority unstable tests. 
+I’d improve automation practices with robust selectors, waits, and retries, 
+and collaborate with the team to stabilize the pipeline and restore sprint velocity.
+
+
+Q2: During production release, you find 2 critical bugs reported by the client that were missed in QA. 
+What’s your approach to fix gaps in process and testing?
+
+Answer : First, I’d reproduce the bugs to understand the root cause, 
+then ensure they are fixed immediately and communicate with stakeholders. 
+Next, perform a thorough root cause analysis, enhance test coverage, and 
+implement process improvements like peer reviews and exploratory testing to 
+prevent recurrence.
